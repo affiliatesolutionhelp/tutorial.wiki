@@ -4,7 +4,7 @@ Step - 2 Set up Telegram Channel
 
 [Step - 3 Set up WhatsApp](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-to-set-up-WhatsApp%3F)
 
-Step - 4 Set up Facebook
+[Step - 4 Set up Facebook](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-to-set-up-Facebook-Page%3F)
 
 Step - 5 Set up Twitter
 
