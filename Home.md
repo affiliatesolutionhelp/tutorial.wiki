@@ -8,4 +8,6 @@ Step - 4 Set up Facebook
 
 Step - 5 Set up Twitter
 
-Step - 6 Set up 
+Step - 6 Set up Private Bot
+
+Step - 7 Set up Express Bot
