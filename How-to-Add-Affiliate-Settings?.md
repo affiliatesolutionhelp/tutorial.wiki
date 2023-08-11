@@ -34,10 +34,10 @@ For Example: 7857857850**
 
 ![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-08-10/9c45ee7a-18a1-4a0f-ae43-f5f45968f268/ascreenshot.jpeg?tl_px=0,302&br_px=859,783&force_format=png&width=560.0&wat_scale=50&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=252,138)
 
-**9. Add Earnkaro Referral Link 
-For Example: https://earnkaro.com?r=6852157&fname=deal
+**9. Add Earnkaro Referral Link** 
+_For Example: https://earnkaro.com?r=6852157&fname=deal_
 
-Please note: In order to obtain the referral link, it is essential to access the EarnKaro website directly, rather than using the EarnKaro mobile app.**
+_Please note: In order to obtain the referral link, it is essential to access the EarnKaro website directly, rather than using the EarnKaro mobile app_
 
 ![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-08-10/a8005e13-1080-4655-a511-2cced86499d9/ascreenshot.jpeg?tl_px=13,427&br_px=872,908&force_format=png&width=560.0&wat_scale=50&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=262,138)
 
@@ -73,18 +73,16 @@ For Example: a1613819100**
 
 **16. Click the Amazon affiliate program**
 
-![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-08-10/24f96bab-c20e-44be-af1e-537702836848/ascreenshot.jpeg?tl_px=0,464&br_px=859,945&force_format=png&width=560.0&wat_scale=50&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=183,212)
+![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-08-11/001def31-7624-4e29-9144-77c5e5d208e0/user_cropped_screenshot.jpeg?tl_px=0,0&br_px=293,221&force_format=png&width=560.0)
 
 **17. Click the Flipkart affiliate program**
 
-![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-08-10/92c23e1c-dab1-42c6-aac8-847c48635046/ascreenshot.jpeg?tl_px=107,464&br_px=966,945&force_format=png&width=560.0&wat_scale=50&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=262,216)
+![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-08-11/be6d0dfe-b7d5-4519-be71-7adb6c44d1b2/user_cropped_screenshot.jpeg?tl_px=0,0&br_px=240,187&force_format=png&width=560.0)
 
 **18. Click the Other affiliate program**
 
-![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-08-10/b9ede539-5757-4bdf-b318-cb1da17afa25/ascreenshot.jpeg?tl_px=336,464&br_px=1196,945&force_format=png&width=560.0&wat_scale=50&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=262,238)
+![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-08-11/c5bb11ec-947d-47b9-a395-9986fbcf2298/user_cropped_screenshot.jpeg?tl_px=0,0&br_px=518,192&force_format=png&width=560.0)
 
 **19. Click "Save"**
 
 ![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-08-10/4fb2ce59-02b7-472d-b5fc-c3b13eb2e7c3/ascreenshot.jpeg?tl_px=0,464&br_px=859,945&force_format=png&width=560.0&wat_scale=50&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=196,271)
-
-
