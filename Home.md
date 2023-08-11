@@ -8,6 +8,6 @@ Step - 4 Set up Facebook
 
 Step - 5 Set up Twitter
 
-Step - 6 Set up Private Bot
+[Step - 6 Set up Private Bot](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-to-set-up-private-bot%3F)
 
 Step - 7 Set up Express Bot
