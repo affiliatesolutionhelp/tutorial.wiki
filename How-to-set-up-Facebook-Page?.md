@@ -28,4 +28,4 @@ For Example: https://facebook.com/dealsonline
 
 **7. Logout and Re-login in Affiliate Solution website to Reflect changes**
 
-Tip: Great job! You've successfully set up a Facebook page on your Affiliate Solution portal.
+Great job! You've successfully set up a Facebook page on your Affiliate Solution portal.
