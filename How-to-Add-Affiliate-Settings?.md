@@ -1,5 +1,3 @@
-# How to Add Affiliate Settings on Affiliate Solution?
-
 This guide provides step-by-step instructions on how to add affiliate settings on Affiliate Solution. By following these steps, users can easily configure their affiliate settings for various platforms like Amazon, Flipkart, Shopsy, ExtraPe, Earnkaro, and more.
 
 **1. Navigate to https://www.affiliatesolution.in/api/login/**
