@@ -8,8 +8,12 @@
 
 [Facebook Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Facebook-Page-Setup)
 
-Step - 5 Set up Twitter
-
 [Private Bot Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Private-Bot-Setup)
 
 [Express Bot Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Express-Bot-Setup)
+
+[Telegram Auto Forwarder Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Telegram-Auto-Forwarder-Setup)
+
+[Clean Message Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Clean-Message-Setup)
+
+[How: Refresh or Delete WhatsApp client](https://github.com/affiliatesolutionhelp/tutorial/wiki/How:-Refresh-or-Delete-WhatsApp-client)
