@@ -161,6 +161,8 @@ Do not again click on Generate Access Token**
 
 **39. Click "Extend Access Token"**
 
+_Please ensure that you have selected "Page" and not "User"_ 
+
 ![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-08-12/19cfbb21-605d-4860-87d4-f8801304aa21/screenshot.jpeg?tl_px=456,398&br_px=1316,879&force_format=png&width=560.0&wat_scale=50&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=262,138)
 
 **40. Copy token**
