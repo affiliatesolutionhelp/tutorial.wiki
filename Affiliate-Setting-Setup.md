@@ -71,15 +71,15 @@ For Example: a1613819100**
 
 ![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-08-10/6b602770-00b1-414b-b921-6aa8061832db/ascreenshot.jpeg?tl_px=0,307&br_px=859,788&force_format=png&width=560.0&wat_scale=50&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=220,138)
 
-**16. Click the Amazon affiliate program**
+**16. Select your Amazon Affiliate partner program**
 
 ![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-08-11/001def31-7624-4e29-9144-77c5e5d208e0/user_cropped_screenshot.jpeg?tl_px=0,0&br_px=293,221&force_format=png&width=560.0)
 
-**17. Click the Flipkart affiliate program**
+**17. Select your Flipkart Affiliate partner program**
 
 ![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-08-11/be6d0dfe-b7d5-4519-be71-7adb6c44d1b2/user_cropped_screenshot.jpeg?tl_px=0,0&br_px=240,187&force_format=png&width=560.0)
 
-**18. Click the Other affiliate program**
+**18. Select your Affiliate partner program**
 
 ![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-08-11/c5bb11ec-947d-47b9-a395-9986fbcf2298/user_cropped_screenshot.jpeg?tl_px=0,0&br_px=518,192&force_format=png&width=560.0)
 
