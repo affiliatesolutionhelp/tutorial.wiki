@@ -16,4 +16,6 @@
 
 [Clean Message Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Clean-Message-Setup)
 
+[Custom Store Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Custom-Store-Setup)
+
 [How: Refresh or Delete WhatsApp client](https://github.com/affiliatesolutionhelp/tutorial/wiki/How:-Refresh-or-Delete-WhatsApp-client)
