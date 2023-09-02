@@ -115,7 +115,7 @@ Other than Amazon & Flipkart Dynamic image will not generated
 
 
 
-# Guide: How to choose dynamic image template?
+# How to choose dynamic image template?
 This guide provides step-by-step instructions on how to choose a dynamic image template for your affiliate solution account. It explains how to navigate the settings menu, select a template, and save your choice. It also provides a demonstration of two different templates and invites viewers to visit their Telegram channel to see the stunningly generated dynamic images in action.
 
 1\. Login into affiliate solution account
