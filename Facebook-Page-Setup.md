@@ -223,7 +223,7 @@ This guide provides step-by-step instructions on how to set up a Facebook group 
 ![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-09-07/ac06b92c-2110-45b5-996b-8a0c87d68232/screenshot.jpeg?tl_px=0,0&br_px=859,480&force_format=png&width=860&wat_scale=76&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=128,86)
 
 
-2\. Click "Chrome Legacy Window"
+2\. Click "Dashboard"
 
 ![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-09-07/744fce31-7c61-4c26-991a-695d5f28e865/screenshot.jpeg?tl_px=0,6&br_px=859,487&force_format=png&width=860&wat_scale=76&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=66,212)
 
