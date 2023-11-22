@@ -31,7 +31,7 @@ It mean system will examine the most recent deals posted within the last 50 minu
 
 6\. Restart your private bot (If you are using)
 
-![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-11-22/703e02ec-dc7e-405a-856a-ec541adefce6/screenshot.jpeg?tl_px=0,332&br_px=859,813&force_format=png&width=860&wat_scale=76&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=390,212)
+![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-11-22/a5e6133c-19e2-40cd-8685-8c53647bfc8f/user_cropped_screenshot.jpeg?tl_px=0,0&br_px=828,364&force_format=png&width=860&wat_scale=76&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=129,176)
 
 
 7\. Go to your Telegram Application\
