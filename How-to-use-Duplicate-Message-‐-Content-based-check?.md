@@ -1,4 +1,3 @@
-# How to detect duplicate message using content based check?
 This guide provides step-by-step instructions on how to detect duplicate messages using content-based checks. It includes details on how to set up the necessary settings and provides examples of possible duplicate input messages. The guide also mentions that the feature is in beta version and offers a solution if it is not working. Viewing this guide would be helpful for anyone looking to implement a duplicate message detection system.
 
 1\. Login into Affiliate Solution Website
