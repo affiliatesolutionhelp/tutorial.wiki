@@ -12,6 +12,8 @@
 
 [Facebook Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Facebook-Page-Setup)
 
+[WordPress Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/WordPress-Setup)
+
 [Private Bot Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Private-Bot-Setup)
 
 [Express Bot Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Express-Bot-Setup)
