@@ -14,6 +14,8 @@
 
 [Express Bot Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Express-Bot-Setup)
 
+[Dynamic Image Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Dynamic-Image-Setup)
+
 [Clean Message Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Clean-Message-Setup)
 
 [AI Message Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-to-set-up-AI-message-template)
