@@ -8,6 +8,8 @@
 
 [WhatsApp Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/WhatsApp-Setup)
 
+[WhatsApp Refresh or Delete client](https://github.com/affiliatesolutionhelp/tutorial/wiki/How:-Refresh-or-Delete-WhatsApp-client)
+
 [Facebook Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Facebook-Page-Setup)
 
 [Private Bot Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Private-Bot-Setup)
@@ -26,4 +28,3 @@
 
 [Custom Store Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Custom-Store-Setup)
 
-[How: Refresh or Delete WhatsApp client](https://github.com/affiliatesolutionhelp/tutorial/wiki/How:-Refresh-or-Delete-WhatsApp-client)
