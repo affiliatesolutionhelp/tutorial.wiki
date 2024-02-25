@@ -1,8 +1,10 @@
 [Affiliate Settings Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Affiliate-Setting-Setup)
 
-[Public Telegram Channel Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Telegram-public-channel-setup)
+[Telegram Public Channel Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Telegram-public-channel-setup)
 
-[Private Telegram Channel Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Telegram-private-channel-setup)
+[Telegram Private Channel Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Telegram-private-channel-setup)
+
+[Telegram Auto Forwarder Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Telegram-Auto-Forwarder-Setup)
 
 [WhatsApp Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/WhatsApp-Setup)
 
@@ -11,8 +13,6 @@
 [Private Bot Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Private-Bot-Setup)
 
 [Express Bot Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Express-Bot-Setup)
-
-[Telegram Auto Forwarder Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Telegram-Auto-Forwarder-Setup)
 
 [Clean Message Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Clean-Message-Setup)
 
