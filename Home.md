@@ -31,3 +31,5 @@
 [Custom Store Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Custom-Store-Setup)
 
 [Transform Special Messgae](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-to-use-transform-special-telegram-message)
+
+[Convert Telegram Link into Hyperlink](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-to-convert-link-into-Hyperlink-in-Telegram)
