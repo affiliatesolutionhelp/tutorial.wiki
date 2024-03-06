@@ -1,3 +1,17 @@
+# What is this feature?
+
+We've integrated a new feature into our Affiliate Solution that automatically converts links into hyperlinks within Telegram. 
+This enhancement proves particularly beneficial when dealing with lengthy URLs, preventing your messages from appearing cluttered. 
+With this feature, your messages maintain a cleaner, more concise appearance, making it easier for your subscribers to read through the content within limited space.
+Take a look on below image
+
+![2024-03-06 21_47_07-Clipboard](https://github.com/affiliatesolutionhelp/tutorial/assets/141989200/f0ba8ca8-a2c4-4225-9fc8-d6088a174d2a)
+
+
+
+
+# How to convert link into Hyperlink in Telegram?
+
 This guide provides step-by-step instructions on how to convert a link into a hyperlink in Telegram. By following these steps, users can easily create clickable links within Telegram messages.
 
 1\. Visit Affiliate Solution Website
