@@ -14,7 +14,7 @@
 
 [WordPress Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/WordPress-Setup)
 
-[Private Bot Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Private-Bot-Setup)
+[Private Bot Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-to-convert-link-into-Hyperlink-in-Telegram#how-to-convert-link-into-hyperlink-in-telegram)
 
 [Express Bot Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Express-Bot-Setup)
 
