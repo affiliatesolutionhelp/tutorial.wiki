@@ -2,6 +2,10 @@
 
 The Transform Special Message feature is a tool that automatically converts special Telegram messages, including formatting such as bold, italic, strikethrough, and more, into visually appealing content.
 
+**Take a look on below screenshot**
+
+![Product category   sub-category identifier by AI (1)](https://github.com/affiliatesolutionhelp/tutorial/assets/141989200/6c81e3b8-76b4-4866-849d-adbd889f4f9c)
+
 **Why should you use this feature?**
 
 **Maintain Message Integrity:** With this feature, you can preserve the original formatting of special Telegram messages while adding your affiliate tag. This ensures that your content remains authentic and engaging.
@@ -11,10 +15,6 @@ The Transform Special Message feature is a tool that automatically converts spec
 **Save Time and Effort:** Instead of manually formatting each message with your affiliate tag, the Transform Special Telegram Message feature automates the process for you. This saves you time and effort, allowing you to focus on other aspects of your affiliate marketing strategy.
 
 **Professional Appearance:** Professionally formatted messages convey a sense of credibility and professionalism. By utilizing this feature, you can ensure that your affiliate content looks polished and professional, helping to build trust with your audience.
-
-### Take a look on below screenshot
-
-![Product category   sub-category identifier by AI (1)](https://github.com/affiliatesolutionhelp/tutorial/assets/141989200/6c81e3b8-76b4-4866-849d-adbd889f4f9c)
 
 
 # How to Set up?
@@ -71,7 +71,7 @@ This guide provides step-by-step instructions on how to use transform special te
 ![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2024-03-03/3784eb89-e372-467b-87c0-1a602f50785c/screenshot.jpeg?tl_px=986,558&br_px=1846,1039&force_format=png&width=860&wat_scale=76&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=402,212)
 
 
-11\. Visit your telegram channel, message has been transformed with your affiliate link
+11\. Head over to your Telegram channel to find your message transformed with your affiliate link.
 
 ![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2024-03-03/d8a29bf8-6dd3-4498-af48-389070103687/user_cropped_screenshot.jpeg?tl_px=0,86&br_px=787,567&force_format=png&width=860&wat_scale=76&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=399,234)
 
