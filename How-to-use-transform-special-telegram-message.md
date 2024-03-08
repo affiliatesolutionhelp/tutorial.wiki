@@ -1,3 +1,24 @@
+# What is the Transform Special Message feature?
+
+The Transform Special Message feature is a tool that automatically converts special Telegram messages, including formatting such as bold, italic, strikethrough, and more, into visually appealing content.
+
+**Why should you use this feature?**
+
+**Maintain Message Integrity:** With this feature, you can preserve the original formatting of special Telegram messages while adding your affiliate tag. This ensures that your content remains authentic and engaging.
+
+**Enhanced Visibility:** Formatted content tends to capture more attention and is more likely to be shared. By using this feature, you can make your affiliate messages stand out in crowded spaces, increasing their visibility and potential for conversion.
+
+**Save Time and Effort:** Instead of manually formatting each message with your affiliate tag, the Transform Special Telegram Message feature automates the process for you. This saves you time and effort, allowing you to focus on other aspects of your affiliate marketing strategy.
+
+**Professional Appearance:** Professionally formatted messages convey a sense of credibility and professionalism. By utilizing this feature, you can ensure that your affiliate content looks polished and professional, helping to build trust with your audience.
+
+### Take a look on below screenshot
+
+![Product category   sub-category identifier by AI (1)](https://github.com/affiliatesolutionhelp/tutorial/assets/141989200/6c81e3b8-76b4-4866-849d-adbd889f4f9c)
+
+
+# How to Set up?
+
 This guide provides step-by-step instructions on how to use transform special telegram messages.
 
 1\. Visit Affiliate Solution website
