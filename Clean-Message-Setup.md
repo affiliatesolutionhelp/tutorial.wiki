@@ -1,3 +1,13 @@
+# What is clean Message?
+Clean message will convert message into your own creative format. Send only product link in Express bot and it will transform into magic
+
+**Take a look on below image**
+
+![Product category   sub-category identifier by AI (1)](https://github.com/affiliatesolutionhelp/tutorial/assets/141989200/225936cb-1b19-4633-8219-2e2846fcf9a5)
+
+
+# How to Set up?
+
 **1. Click here:**
 
 ![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2023-08-12/c9d7dcf5-81d0-43b2-b324-84afa267dad9/screenshot.jpeg?tl_px=0,599&br_px=859,1080&force_format=png&width=560.0&wat_scale=50&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=97,156)
