@@ -3,7 +3,8 @@ Clean message will convert message into your own creative format. Send only prod
 
 **Take a look on below image**
 
-![Product category   sub-category identifier by AI (1)](https://github.com/affiliatesolutionhelp/tutorial/assets/141989200/225936cb-1b19-4633-8219-2e2846fcf9a5)
+![2024-03-08 10_08_24-Clipboard](https://github.com/affiliatesolutionhelp/tutorial/assets/141989200/5afd6131-c4eb-4e57-b279-b19e915c29c9)
+
 
 
 # How to Set up?
