@@ -33,3 +33,5 @@
 [Transform Special Messgae](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-to-use-transform-special-telegram-message)
 
 [Convert Telegram Link into Hyperlink](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-to-convert-link-into-Hyperlink-in-Telegram#how-to-convert-link-into-hyperlink-in-telegram)
+
+[How to connect Wishlink](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-to-connect-Wishlink-account)
