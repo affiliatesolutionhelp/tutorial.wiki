@@ -35,3 +35,5 @@
 [Convert Telegram Link into Hyperlink](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-to-convert-link-into-Hyperlink-in-Telegram#how-to-convert-link-into-hyperlink-in-telegram)
 
 [How to connect Wishlink](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-to-connect-Wishlink-account)
+
+[How to get WhatsApp channel ID](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-to-get-Channe-ID-from-WhatsApp-web)
