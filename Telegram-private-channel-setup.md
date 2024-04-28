@@ -1,4 +1,4 @@
-This guide provides step-by-step instructions on how to add a private Telegram channel. It includes creating a private channel, adding a bot as an admin, obtaining the channel ID and bot token, and configuring the channel in an affiliate solution. By following these steps, users can successfully set up a public Telegram channel for posting deal messages.
+This guide provides step-by-step instructions on how to add a private Telegram channel. It includes creating a private channel, adding a bot as an admin, obtaining the channel ID and bot token, and configuring the channel in an affiliate solution. By following these steps, users can successfully set up a private Telegram channel for posting deal messages.
 
 **1. Let's create new Private Channel in Telegram Application**
 
