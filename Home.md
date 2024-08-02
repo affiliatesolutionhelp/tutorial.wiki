@@ -8,6 +8,8 @@
 
 [WhatsApp Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/WhatsApp-Setup)
 
+[WhatsApp Channel Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/WhatsApp-Channel-Set-up)
+
 [WhatsApp Refresh or Delete client](https://github.com/affiliatesolutionhelp/tutorial/wiki/How:-Refresh-or-Delete-WhatsApp-client)
 
 [Facebook Setup](https://github.com/affiliatesolutionhelp/tutorial/wiki/Facebook-Page-Setup)
