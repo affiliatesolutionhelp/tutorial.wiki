@@ -76,7 +76,7 @@ Go to **Post Settings** menu
 
 11\. Type like below
 
-&lt;b&gt;Shop Now&lt;b/&gt;
+`<b>Shop Now</b>`
 
 **IMPORTANT: Please make sure you have added correct HTML tag, else it will not post message on Telegram**
 
