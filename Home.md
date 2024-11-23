@@ -39,3 +39,5 @@
 [How to connect Wishlink](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-to-connect-Wishlink-account)
 
 [How to get WhatsApp channel ID](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-to-get-Channe-ID-from-WhatsApp-web)
+
+[Whitelist Store](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-To-Use-Whitelist-Store)
