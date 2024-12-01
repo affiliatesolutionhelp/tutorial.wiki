@@ -41,3 +41,5 @@
 [How to get WhatsApp channel ID](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-to-get-Channe-ID-from-WhatsApp-web)
 
 [Whitelist Store](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-To-Use-Whitelist-Store)
+
+[Generate Gemini API Key](https://github.com/affiliatesolutionhelp/tutorial/wiki/Gemini-API-Key)
