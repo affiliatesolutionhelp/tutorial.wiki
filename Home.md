@@ -44,6 +44,6 @@
 
 [Generate Gemini API Key](https://github.com/affiliatesolutionhelp/tutorial/wiki/Gemini-API-Key)
 
-[Rewrite Message Using AI](https://github.com/affiliatesolutionhelp/tutorial/wiki/Rewrite-Message-using-AI)
+[AI - Rewrite Message Using AI](https://github.com/affiliatesolutionhelp/tutorial/wiki/Rewrite-Message-using-AI)
 
-[Send AI Generated Message Template](https://github.com/affiliatesolutionhelp/tutorial/wiki/Send-AI-generated-message-template)
+[AI - Send AI Generated Message Template](https://github.com/affiliatesolutionhelp/tutorial/wiki/Send-AI-generated-message-template)
