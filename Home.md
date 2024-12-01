@@ -43,3 +43,5 @@
 [Whitelist Store](https://github.com/affiliatesolutionhelp/tutorial/wiki/How-To-Use-Whitelist-Store)
 
 [Generate Gemini API Key](https://github.com/affiliatesolutionhelp/tutorial/wiki/Gemini-API-Key)
+
+[Rewrite Message Using AI](https://github.com/affiliatesolutionhelp/tutorial/wiki/Rewrite-Message-using-AI)
