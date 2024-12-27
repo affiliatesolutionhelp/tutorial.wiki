@@ -35,17 +35,19 @@ This guide offers a straightforward method for utilizing AI to enhance your mess
 
 *Note: This feature works only in the Express bot, not in the Private bot.*
 
-![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2024-12-01/2d62f33e-1e64-4091-91a5-72329ea939c2/ascreenshot.jpeg?tl_px=956,642&br_px=1644,1027&force_format=jpeg&q=100&wat_scale=61&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=71,293)
+![68747470733a2f2f616a65757762687668722e636c6f7564696d672e696f2f636f6c6f6e792d7265636f726465722e73332e616d617a6f6e6177732e636f6d2f66696c65732f323032342d31322d30312f32643632663333652d316536342d343039312d3931613](https://github.com/user-attachments/assets/285de426-5e8c-4c86-bc19-980c5055588b)
+
 
 
 8\. The bot has now restarted.
 
-![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2024-12-01/72ed3ff8-4be1-41c0-a1d0-672b38a786cf/ascreenshot.jpeg?tl_px=950,553&br_px=1810,1034&force_format=jpeg&q=100&width=860&wat_scale=76&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=-290,-64)
+![8](https://github.com/user-attachments/assets/cc7c40ba-8173-41f8-a04a-c46dfa1195a9)
 
 
 9\. Let's post a deal into the Express bot and see how the AI generates the rewritten message.
 
-![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2024-12-01/3c101b6e-c8df-4c0a-91ae-999ff802c6ef/ascreenshot.jpeg?tl_px=957,512&br_px=1817,993&force_format=jpeg&q=100&width=860&wat_scale=76&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=-461,-173)
+![9](https://github.com/user-attachments/assets/c4dd3eaa-92f7-4d96-acf6-9eb4c147e652)
+
 
 
 10\. You can see that the AI has rewritten the message in a beautiful template.
@@ -55,12 +57,12 @@ This guide offers a straightforward method for utilizing AI to enhance your mess
 
 11\. Let's try one more message.
 
-![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2024-12-01/9014bb19-d87a-494b-91f8-4b20084c54c5/ascreenshot.jpeg?tl_px=966,555&br_px=1826,1036&force_format=jpeg&q=100&width=860&wat_scale=76&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=1546,260)
+![11](https://github.com/user-attachments/assets/6ef2fd31-3a91-4841-89e8-3515de6d3e12)
 
 
 12\. See the AI's re-written message in the reply output.
 
-![](https://ajeuwbhvhr.cloudimg.io/colony-recorder.s3.amazonaws.com/files/2024-12-01/3ee1c2df-d4f2-42e6-8280-911d1fc1f528/ascreenshot.jpeg?tl_px=965,508&br_px=1825,989&force_format=jpeg&q=100&width=860&wat_scale=76&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=-201,-98)
+![12](https://github.com/user-attachments/assets/61119b34-e744-4c1a-a111-5d83d1c16886)
 
 
 13\. You can see that the AI has rewritten the message in a beautiful template.
