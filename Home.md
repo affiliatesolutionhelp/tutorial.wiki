@@ -47,3 +47,5 @@
 [AI - Rewrite Message Using AI](https://github.com/affiliatesolutionhelp/tutorial/wiki/Rewrite-Message-using-AI)
 
 [AI - Send AI Generated Message Template](https://github.com/affiliatesolutionhelp/tutorial/wiki/Send-AI-generated-message-template)
+
+[YOURLS](https://github.com/affiliatesolutionhelp/tutorial/wiki/YOURLS-set-up)
